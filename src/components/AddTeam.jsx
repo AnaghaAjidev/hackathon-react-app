@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import axios from 'axios'
+import NavBar from './NavBar'
 
 const AddTeam = () => {
 
@@ -57,7 +58,6 @@ const AddTeam = () => {
     }
 
     return (
-
         <div
             className="py-5"
             style={{
